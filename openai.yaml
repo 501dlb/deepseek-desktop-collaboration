@@ -1,0 +1,6 @@
+interface:
+  display_name: "Deep Seek 桌面端协作"
+  short_description: "按指定工作区和原会话协作 DeepSeek Desktop"
+  default_prompt: "Use $deepseek-desktop-collaboration to send this authorized task to my specified DeepSeek Desktop workspace and existing session, then verify the result."
+policy:
+  allow_implicit_invocation: true
